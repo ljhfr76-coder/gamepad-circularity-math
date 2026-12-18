@@ -18,3 +18,13 @@ Run all 18 local-only browser hardware tests with zero downloads at [rigtestlab.
 
 ## License
 MIT
+
+<!-- wave3-rigtestlab-links -->
+## Related Client-Side Hardware Diagnostic Instruments
+
+All diagnostic tools run locally in your browser at [RigTestLab](https://rigtestlab.com) in **English**, **Deutsch (`/de`)**, and **Español (`/es`)** with zero telemetry uploads:
+
+- **Spacebar Stabilizer Chatter & Debounce Test**: [Spacebar Counter](https://rigtestlab.com/spacebar-counter) ([DE](https://rigtestlab.com/de/spacebar-counter) · [ES](https://rigtestlab.com/es/spacebar-counter)) — blocks `event.repeat` holds, tracks hold time & shortest release-to-press gap, and flags `<35ms` stabilizer bounce.
+- **165Hz Acoustic Speaker Water Eject**: [Speaker Water Eject](https://rigtestlab.com/speaker-water-eject) ([DE](https://rigtestlab.com/de/speaker-water-eject) · [ES](https://rigtestlab.com/es/speaker-water-eject)) — pure Web Audio API 165Hz pulse + 140–220Hz cavity sweep with soft-ramp safety envelope.
+- **Mouse Real DPI Calibration & Aim Overshoot**: [Mouse DPI Analyzer](https://rigtestlab.com/mouse-dpi-analyzer) · [Aim Trainer Test](https://rigtestlab.com/aim-trainer-test)
+- **Full Spanish Hardware Suite**: [RigTestLab en Español](https://rigtestlab.com/es) · [Test de Mando Online](https://rigtestlab.com/es/gamepad-tester)
