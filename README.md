@@ -33,11 +33,3 @@ Zero-dependency TypeScript/JavaScript reference algorithms for 72-sector polar a
 ## License
 
 MIT
-
-<!-- wave6-start -->
-### Wave-6 Xbox, Keyboard Chatter & Full Japanese (`/ja`) Suite (RigTestLab)
-- **[Xbox Series X|S & Elite 2 Controller Test](https://rigtestlab.com/xbox-controller-test)** — Live LT/RT Impulse Trigger symmetry oscilloscope, LB/RB microswitch `<65ms` chatter counter, stick drift/circularity & dual rumble.
-- **[Mechanical Keyboard Chatter & Bounce Analyzer](https://rigtestlab.com/keyboard-chatter-test)** — Per-key 35ms/50ms/80ms double-typing detection with automatic `event.repeat` hold filtering & faulty switch leaderboard.
-- **[Hardware Model Benchmarks Hub (25 Devices)](https://rigtestlab.com/devices)** — USB VID:PID auto-claimed benches for PS5 DualSense, Xbox Elite 2, Joy-Con, Superlight 2 & Viper V3 Pro.
-- **[RigTestLab 日本語版 (Full Native Japanese · 27 Tools)](https://rigtestlab.com/ja)** — [Xboxコントローラーテスト](https://rigtestlab.com/ja/xbox-controller-test) · [キーボード チャタリングテスト](https://rigtestlab.com/ja/keyboard-chatter-test) · [Switch Joy-Con ドリフトテスト](https://rigtestlab.com/ja/joy-con-drift-test).
-<!-- wave6-end -->
