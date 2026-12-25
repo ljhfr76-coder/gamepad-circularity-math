@@ -1,0 +1,55 @@
+{
+  "name": "@ljhfr76-coder/gamepad-circularity-math",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript/ESM toolkit for W3C Gamepad API stick drift diagnostics, 72-sector polar circularity error metrics, and USB VID:PID controller identification.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "gamepad-drift": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://rigtestlab.com/controller-circularity-test",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ljhfr76-coder/gamepad-circularity-math.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ljhfr76-coder/gamepad-circularity-math/issues"
+  },
+  "keywords": [
+    "gamepad",
+    "stick-drift",
+    "circularity",
+    "controller-tester",
+    "dualsense",
+    "xbox-controller",
+    "joy-con",
+    "hall-effect",
+    "vid-pid",
+    "w3c-gamepad-api"
+  ],
+  "author": "RigTestLab",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/gamepad-drift.test.mjs",
+    "demo": "node dist/cli.js --demo"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
