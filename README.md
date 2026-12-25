@@ -1,34 +1,29 @@
-# Gamepad Circularity, Stick Drift & VID:PID Reference Math
+# gamepad-circularity-math
 
-Zero-dependency TypeScript/JavaScript reference algorithms for 72-sector polar analog stick circularity error, deadzone drift grading, switch double-click bounce thresholds, and USB `VID:PID` controller auto-identification.
+Zero-dependency TypeScript/ESM library for W3C Gamepad API resting stick drift classification, 72-sector polar circularity error scoring, and USB `VID:PID` controller identification.
 
-**Live Browser Diagnostics (Zero Install, Client-Side Only):** [RigTestLab Device Diagnostics Hub](https://rigtestlab.com/devices)
+- **Interactive Sandbox**: https://ljhfr76-coder.github.io/gamepad-circularity-math/
+- **Full Browser Diagnostics Bench**: [RigTestLab Circularity Tester](https://rigtestlab.com/controller-circularity-test) · [Gamepad Tester](https://rigtestlab.com/gamepad-tester) · [25-Model Device Profiles](https://rigtestlab.com/devices)
 
-## Supported Hardware Benchmarks & Interactive Testers
+## Quick Start (ESM / jsDelivr)
 
-- [PS5 DualSense Drift & Trigger Test](https://rigtestlab.com/controller-test/ps5-dualsense)
-- [PS5 DualSense Edge Calibration](https://rigtestlab.com/controller-test/ps5-dualsense-edge)
-- [Xbox Elite Series 2 Stick Drift Test](https://rigtestlab.com/controller-test/xbox-elite-series-2)
-- [Nintendo Switch Pro Controller Test](https://rigtestlab.com/controller-test/switch-pro-controller)
-- [Switch Joy-Con Drift Diagnostics](https://rigtestlab.com/controller-test/nintendo-joy-con)
-- [8BitDo Ultimate 2C Hall Effect Check](https://rigtestlab.com/controller-test/8bitdo-ultimate-2c)
-- [GuliKit KK3 Max Circularity Check](https://rigtestlab.com/controller-test/gulikit-kk3-max)
-- [Logitech G Pro X Superlight 2 Test](https://rigtestlab.com/mouse-test/logitech-g-pro-x-superlight-2)
-- [Logitech G502 Hero Double-Click Test](https://rigtestlab.com/mouse-test/logitech-g502-hero)
-- [Razer Viper V3 Pro 8000Hz Polling Test](https://rigtestlab.com/mouse-test/razer-viper-v3-pro)
-- [Razer DeathAdder V3 Pro Switch Check](https://rigtestlab.com/mouse-test/razer-deathadder-v3-pro)
-- [Full 25-Model Device Diagnostics Directory](https://rigtestlab.com/devices)
+```js
+import { classifyStickDrift, CircularityAnalyzer, identifyGamepad } from "https://cdn.jsdelivr.net/gh/ljhfr76-coder/gamepad-circularity-math@v1.0.0/dist/index.js";
 
-## Key Metrics Covered
+console.log(classifyStickDrift(0.08, -0.04));
+console.log(identifyGamepad("Wireless Controller (STANDARD GAMEPAD Vendor: 054c Product: 0ce6)"));
+```
 
-- **Circularity Error (%)**: 72-sector 5° angular bucket radial deviation against ideal unit circle ($r = 1.0$) with outer-axis overshoot detection.
-- **Resting Stick Drift**: 5-second hands-off RMS radial jitter and recommended deadzone floor for ALPS RKJXV potentiometers vs Hall Effect / TMR sensors.
-- **Shareable Verification Links**: Stateless Base64URL diagnostic snapshots with integrity checksums (no server database required).
+## Local Development & Tests
 
-## Core Utilities
+```bash
+npm test
+npm run demo
+```
 
-- [Gamepad Tester](https://rigtestlab.com/gamepad-tester) | [Circularity Error Test](https://rigtestlab.com/controller-circularity-test) | [Mouse Double-Click Test](https://rigtestlab.com/mouse-double-click-test) | [Mouse Polling Rate Test](https://rigtestlab.com/mouse-polling-rate-test)
-- Multilingual editions: [Deutsch](https://rigtestlab.com/de) · [Español](https://rigtestlab.com/es) · [Português](https://rigtestlab.com/pt)
+## Zero-Permission Chrome Extension (Sideload Release)
+
+Download `rigtestlab-cws-v1.0.0.zip` from [GitHub Releases](https://github.com/ljhfr76-coder/gamepad-circularity-math/releases), extract locally, and load unpacked in `chrome://extensions`. Declares `"permissions": []`.
 
 ## License
 
