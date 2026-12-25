@@ -46,7 +46,7 @@
   }
   .crumb strong { color: var(--ink); font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 13px; }
   .crumb:hover { color: var(--ink); }
-  .top-meta { display: inline-flex; align-items: center; gap: 8px; }
+  .top-meta { display: inline-flex; align-items: center; gap: 7px; flex-wrap: wrap; }
   .chip {
     display: inline-flex; align-items: center; gap: 6px;
     padding: 4px 10px; border-radius: 999px;
@@ -264,7 +264,7 @@
             <div class="kpi"><div class="kpi-label">Angle</div><div class="kpi-val" id="kAng">—</div></div>
             <div class="kpi"><div class="kpi-label">Min deadzone</div><div class="kpi-val" id="kDz">—</div></div>
           </div>
-          <svg id="stickPlot" viewBox="-120 -120 240 240" width="236" height="236" role="img" aria-label="Stick resting drift polar plot">
+          <svg id="stickPlot" viewBox="-115 -115 230 230" width="228" height="228" role="img" aria-label="Stick resting drift polar plot">
             <circle cx="0" cy="0" r="100" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
             <circle cx="0" cy="0" r="60" fill="none" stroke="#f59e0b" stroke-width="1" stroke-dasharray="3 3" />
             <circle cx="0" cy="0" r="25" fill="rgba(16,185,129,0.08)" stroke="#10b981" stroke-width="1.2" />
@@ -272,8 +272,8 @@
             <line x1="0" y1="-100" x2="0" y2="100" stroke="#e2e8f0" stroke-width="1" />
             <line id="driftVec" x1="0" y1="0" x2="35" y2="-20" stroke="#0b63ce" stroke-width="2" />
             <circle id="driftDot" cx="35" cy="-20" r="6" fill="#0b63ce" stroke="#ffffff" stroke-width="2" />
-            <text x="0" y="114" text-anchor="middle" font-size="9.5" fill="#64748b" font-family="ui-monospace, monospace">Green 0.05 healthy · Amber 0.12 RMA redline (5× zoom)</text>
           </svg>
+          <p class="sub" style="margin:10px 0 0;text-align:center;font-size:12px">Green 0.05 healthy · Amber 0.12 RMA redline (5× zoom)</p>
         </div>
       </div>
     </section>
